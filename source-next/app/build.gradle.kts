@@ -10,6 +10,7 @@ plugins {
 android {
     namespace = "com.xayah.databackup"
     compileSdk = libs.versions.compileSdk.get().toInt()
+    compileSdkMinor = libs.versions.compileSdkMinor.get().toInt()
 
     defaultConfig {
         applicationId = "com.xayah.databackup"

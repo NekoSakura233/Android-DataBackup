@@ -30,6 +30,7 @@ workRuntimeKtx = "2.11.2"
 
 # Gradle
 compileSdk = "37"
+compileSdkMinor = "0"
 minSdk = "24"
 targetSdk = "37"
 versionCode = "3501150" # __(API)____(version)_(abi)

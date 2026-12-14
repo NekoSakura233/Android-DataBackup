@@ -8,6 +8,7 @@ android {
     namespace = "com.xayah.libnative"
     ndkVersion = libs.versions.ndkVersion.get()
     compileSdk = libs.versions.compileSdk.get().toInt()
+    compileSdkMinor = libs.versions.compileSdkMinor.get().toInt()
 
     buildFeatures {
         buildConfig = true
